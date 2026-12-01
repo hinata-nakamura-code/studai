@@ -36,6 +36,7 @@
 - 配信：AWS Amplify Hosting（ap-northeast-1）。main が本番
 - DB：Aurora Serverless v2（PostgreSQL、最小 0 ACU で自動停止、最大 1〜2 ACU）＋RDS Data API。停止からの再開待ち（約15秒）は自動で再試行し、画面に「起動中」を表示する
 - DB アクセスはリポジトリ層で抽象化する。ローカルは docker compose の PostgreSQL 16 に直接接続、本番は Data API 経由
+- リポジトリ層の中は Drizzle ORM（ローカルは node-postgres、本番は Data API のドライバー。マイグレーションは drizzle-kit）。2026-12-01 に決定（ADR は TASK-P06、Data API 経由の動作は TASK-E01 で確かめる）
 - AI：Claude API。使うモデルは設定で切り替えられるようにする（モデルの選定は未決）
 - テスト・CI：Vitest、Playwright、GitHub Actions（lint・型チェック・テスト）
 - 監視：CloudWatch（Sentry は必要なら）
@@ -75,6 +76,5 @@
 
 ## 未決事項（実装前に確認すること）
 - データモデルの階層（4階層か3階層か）：TASK-P07
-- DB アクセスの方法（Data API 対応の ORM か、SQL を直接書くか）：TASK-P08
 - AI モデル：TASK-P09
 - 画面の状態管理が必要か：TASK-P10
