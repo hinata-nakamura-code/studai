@@ -24,3 +24,4 @@
 | ログインの仕組み（Auth.js・Better Auth・Cognito） | [authentication.md](authentication.md) | TASK-H01 |
 | Amplify Hosting | [amplify-hosting.md](amplify-hosting.md) | TASK-H01 |
 | Aurora Serverless v2・Data API | [aurora-data-api.md](aurora-data-api.md) | TASK-H01 |
+| DB アクセスの方法（ORM・クエリビルダー・SQL を直接書く） | [db-access.md](db-access.md) | TASK-P08 |
