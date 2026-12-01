@@ -7,7 +7,7 @@
 | フェーズ | MVP準備 |
 | ブランチ | docs/TASK-P08-db-access |
 | PR | https://github.com/hinata-nakamura-code/studai/pull/10 |
-| ステータス | 🔵 レビュー待ち（PR #10） |
+| ステータス | ✅ 完了（PR #10 で develop にマージ済み） |
 
 ---
 
@@ -17,7 +17,7 @@
 
 | 項目 | 内容 |
 |------|------|
-| 状態 | 🔵 レビュー待ち（PR #10） |
+| 状態 | ✅ 完了（PR #10 で develop にマージ済み） |
 | やったこと | 学習メモ `docs/learning/db-access.md` を追加し、`docs/learning/README.md` の一覧に足した。`CLAUDE.md` の技術構成に Drizzle ORM の1行を足し、未決事項から P08 を消した。`docs/01-product/plan.md` の段階2の表・図・「今始められるもの」から P08 を外し、P11 の依存から P08 を外した。`docs/ai-usage.md` に TASK-P08 の項目を足した |
 | 証跡 | 学習メモ：`docs/learning/db-access.md`／PR：https://github.com/hinata-nakamura-code/studai/pull/10 ／レビュー記録：`docs/04-quality/reviews/TASK-P08-review.md`（レビューが作る） |
 | 判断したこと | 作者の判断：DB アクセスに Drizzle ORM を使う（ローカルは node-postgres、本番は Data API のドライバー、マイグレーションは drizzle-kit）。ADR は TASK-P06 でまとめて作るため、この PR では作らない |
