@@ -6,8 +6,8 @@
 | 担当 | PM（claude.ai） |
 | フェーズ | MVP準備 |
 | ブランチ | docs/TASK-P08-db-access |
-| PR | （作成したら URL を書く） |
-| ステータス | 🔵 レビュー待ち |
+| PR | https://github.com/hinata-nakamura-code/studai/pull/10 |
+| ステータス | 🔵 レビュー待ち（PR #10） |
 
 ---
 
@@ -17,9 +17,9 @@
 
 | 項目 | 内容 |
 |------|------|
-| 状態 | 🔵 レビュー待ち |
+| 状態 | 🔵 レビュー待ち（PR #10） |
 | やったこと | 学習メモ `docs/learning/db-access.md` を追加し、`docs/learning/README.md` の一覧に足した。`CLAUDE.md` の技術構成に Drizzle ORM の1行を足し、未決事項から P08 を消した。`docs/01-product/plan.md` の段階2の表・図・「今始められるもの」から P08 を外し、P11 の依存から P08 を外した。`docs/ai-usage.md` に TASK-P08 の項目を足した |
-| 証跡 | 学習メモ：`docs/learning/db-access.md`／レビュー記録：`docs/04-quality/reviews/TASK-P08-review.md`（レビューが作る） |
+| 証跡 | 学習メモ：`docs/learning/db-access.md`／PR：https://github.com/hinata-nakamura-code/studai/pull/10 ／レビュー記録：`docs/04-quality/reviews/TASK-P08-review.md`（レビューが作る） |
 | 判断したこと | 作者の判断：DB アクセスに Drizzle ORM を使う（ローカルは node-postgres、本番は Data API のドライバー、マイグレーションは drizzle-kit）。ADR は TASK-P06 でまとめて作るため、この PR では作らない |
 | 確認方法と結果 | `git diff --stat develop` が上のファイルとこの progress.md だけ。CLAUDE.md・plan.md・学習メモの内容（Drizzle、ADR は P06、確認は E01）が食い違わないことを目で確認。アプリのコードがまだないため、テスト・lint は対象外 |
 | 説明のポイント | ① ローカル（直接接続）と本番（Data API）の両方に公式に対応しているかを決め手にした ② ORM でも SQL に近い書き方を選び、生成された SQL を確認することで SQL の学びを残す ③ 採用は決めたが、Data API 経由の動作はスパイク（E01）で確かめてから ADR にする |
