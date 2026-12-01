@@ -59,9 +59,9 @@
 4. 機能と一緒にテストを書き、テストと lint を通す。失敗したまま終えない
 5. 判断が入った箇所は ADR の下書きを作り、AI に任せたこと・作者が判断したことを `docs/ai-usage.md` に1タスク1項目で追記する
 6. reviewer サブエージェントで差分を確認し、正しさ・要件・公開してよい内容に関わる指摘を直す。結果を `docs/04-quality/reviews/TASK-<ID>-review.md` に書く
-7. push して develop 宛ての PR を作る（作者の承認は要らない）
-8. progress.md の完了報告欄を埋め、ステータスと「状態」を「🔵 レビュー待ち（PR #番号）」にしてコミットし、push する。チャットには「progress.md を更新しました（パス）」と一言だけ書く
-9. Claude Code は自分の判断で PR をマージしない。レビューが「マージしてOK」を出し、作者から「マージして」と言われたときだけ、rules.md 5-1 の 6 の手順でマージする。修正の依頼が来たら、git pull で作業用ブランチを最新にしてから直して push する（force push はしない）
+7. 作業用ブランチにコミットする（まだ push しない）。progress.md の完了報告欄を埋め、ステータスと「状態」を「🔵 レビュー待ち」にする。develop を最新にし（進んでいたら作業用ブランチを追いつかせ）、`git diff develop...HEAD` の結果を `docs/private/reviews/TASK-<ID>.diff` に書き出す。チャットには「progress.md を更新しました（パス）」と一言だけ書く
+8. 修正の依頼が来たら、同じ作業用ブランチで直してコミットし、diff を書き出し直す
+9. レビューの OK が出て、作者から「push して」と言われたら、progress.md を「✅ 完了（develop にマージ済み）」にしてレビュー記録と一緒にコミットし、push して develop 宛ての PR を作り、マージして作業用ブランチを消す（rules.md 5-1 の 8）。claude.ai の役割が `docs/private/reviews/TASK-<ID>.patch` に置いた変更も、作者に頼まれたら develop から作業用ブランチを作って当て、同じようにコミット・push・マージする（rules.md 5-2）。force push はしない
 
 ## 費用（エンジニアとして守ること）
 - 置いておくだけで課金される部品（ALB、NAT ゲートウェイ、常時起動の RDS、Fargate、パブリック IPv4）は追加しない。必要なときは、月額の目安を示して確認を取る

@@ -3,7 +3,7 @@
 タスクごとのレビュー結果と、指摘をどう判断・反映したかを残します。
 
 - ファイル名：`TASK-<ID>-review.md`
-- 書く人：reviewer サブエージェントの結果は Claude Code（PR 前）、claude.ai の【レビュー】の結果はレビュー（PR 後）
+- 書く人：reviewer サブエージェントの結果は Claude Code、claude.ai の【レビュー】の結果はレビュー（どちらも push の前に、ローカルで書く）
 
 ## 書き方
 
@@ -16,7 +16,7 @@
 | 高 | （例）src/xxx.ts:42 | 〇〇 | 直す | コミット abc1234 |
 | 低 | … | … | 見送り（理由） | — |
 
-## 2回目（claude.ai【レビュー】・YYYY-MM-DD・PR #番号）
+## 2回目（claude.ai【レビュー】・YYYY-MM-DD）
 …
 ```
 
