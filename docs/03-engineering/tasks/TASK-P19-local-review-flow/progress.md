@@ -6,7 +6,7 @@
 | 担当 | PM（claude.ai） |
 | フェーズ | MVP準備 |
 | ブランチ | docs/TASK-P19-local-review-flow |
-| ステータス | 🔵 レビュー待ち |
+| ステータス | ✅ 完了（develop にマージ済み） |
 
 ---
 
@@ -16,7 +16,7 @@
 
 | 項目 | 内容 |
 |------|------|
-| 状態 | 🔵 レビュー待ち |
+| 状態 | ✅ 完了（develop にマージ済み） |
 | やったこと | `docs/rules.md` の 1.（役割）・5-1・5-2・5-4・6.・7.・8.・10. を、やり取りとレビューをローカル（PC の Studai フォルダ）で行い、GitHub への push・PR・マージは Claude Code だけが行う流れに直した。レビュー用の差分とパッチの置き場所（`docs/private/reviews/`）を 7. に足した。レビュー（1回目）を受けて、claude.ai の役割の変更はパッチにして置くこと、レビューの前に develop を最新にすること、フォルダにつなげないときの手順、progress.md を完了にするのは push のときの Claude Code であることを足した。`CLAUDE.md` の「1タスクの進め方」の 7〜9、`docs/templates/progress.md`（PR の欄を削除）、`docs/04-quality/reviews/README.md` を同じ内容に合わせた。`docs/ai-usage.md` に項目を足した |
 | 証跡 | この progress.md、レビュー記録：`docs/04-quality/reviews/TASK-P19-review.md`（レビューが作る） |
 | 判断したこと | 作者の判断：claude.ai の役割は GitHub に書き込まず、Studai フォルダにファイルを置く。レビューはローカルで済ませ、OK が出たタスクだけ Claude Code が push・マージする。設計の資料は今までどおり Notion が正本。PM の判断：保護しているブランチは外さず、PR はマージの手続きとして残す。`.claude/agents/reviewer.md` は「PR を作る前に使う」の記述が新しい流れでも意味が通るので直さない |
@@ -31,7 +31,7 @@
 | 完了条件 | 状態 |
 |----------|------|
 | rules.md・CLAUDE.md・ひな形が新しい流れで食い違わない | ✅ |
-| レビューの OK のあと、Claude Code が push・マージする | ⬜ |
+| レビューの OK のあと、Claude Code が push・マージする | ✅ |
 
 ## 作業ログ
 
