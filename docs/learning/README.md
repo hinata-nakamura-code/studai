@@ -25,3 +25,4 @@
 | Amplify Hosting | [amplify-hosting.md](amplify-hosting.md) | TASK-H01 |
 | Aurora Serverless v2・Data API | [aurora-data-api.md](aurora-data-api.md) | TASK-H01 |
 | DB アクセスの方法（ORM・クエリビルダー・SQL を直接書く） | [db-access.md](db-access.md) | TASK-P08 |
+| データモデルの階層と項目（タスク兼メモ） | [data-hierarchy.md](data-hierarchy.md) | TASK-P07 |
