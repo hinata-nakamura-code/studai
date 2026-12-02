@@ -68,6 +68,8 @@
 
 完了＝レビュー済みで develop にマージ済み。途中で止まったときは、progress.md の完了報告欄に「途中で停止（理由）」と書く。
 
+Claude Code が同時に進めるのは1タスクだけにする（1タスク＝1ブランチ）。複数の Claude Code を同時に動かす機能（Agent Teams）は MVP では使わない（TASK-P14 で決定。公開後に見直す）。reviewer などのサブエージェントは使ってよい。
+
 ### 5-2. PM・デザイン・レビューのタスク（claude.ai）
 
 - 成果物は、GitHub の最新の develop に対するパッチにして `docs/private/reviews/TASK-<ID>.patch` に置く（progress.md も作った役割が書き、パッチに入れる）。作業ツリーに直接置かない（Claude Code が別のタスクのブランチにいるときに変更が混ざるため）
