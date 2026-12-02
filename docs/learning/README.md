@@ -26,3 +26,4 @@
 | Aurora Serverless v2・Data API | [aurora-data-api.md](aurora-data-api.md) | TASK-H01 |
 | DB アクセスの方法（ORM・クエリビルダー・SQL を直接書く） | [db-access.md](db-access.md) | TASK-P08 |
 | データモデルの階層と項目（タスク兼メモ） | [data-hierarchy.md](data-hierarchy.md) | TASK-P07 |
+| 複数の Claude Code を同時に動かす機能（Agent Teams） | [parallel-agents.md](parallel-agents.md) | TASK-P14 |
